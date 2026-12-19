@@ -3,484 +3,460 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Megbar Wondie Birhan | Academic Portfolio</title>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
-:root{--navy:#102b46;--blue:#1769aa;--gold:#d9a441;--light:#f4f7fb;--ink:#243447;--muted:#66788a;--white:#fff}
+:root{--navy:#102b46;--blue:#1769aa;--gold:#e4b34f;--bg:#f3f6fa}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--light);line-height:1.65}
-header{background:linear-gradient(120deg,#102b46,#1769aa);color:white;padding:48px 7% 36px}
-header .tag{color:#f2c66d;text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:bold}
-header h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:12px 0}
-header p{max-width:750px;margin:8px 0;color:#e8f1fa}
-nav{background:#fff;padding:13px 7%;display:flex;gap:20px;flex-wrap:wrap;position:sticky;top:0;z-index:5;box-shadow:0 2px 10px #102b4615}
-nav a{color:var(--navy);text-decoration:none;font-weight:bold;font-size:14px}
-nav a:hover{color:var(--blue)}
-main{max-width:1120px;margin:auto;padding:30px 22px}
-section{background:white;border-radius:13px;padding:26px;margin:22px 0;box-shadow:0 4px 18px #102b460c}
-h2{color:var(--navy);margin-top:0;border-bottom:2px solid #e8edf3;padding-bottom:10px}
-h3{color:var(--blue);margin-bottom:5px}
-p{margin-top:7px}
-.muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
-.item{border:1px solid #e5ebf1;border-radius:10px;padding:16px;margin:10px 0}
-.item h3{margin-top:0}
-.btn,button{background:var(--blue);color:white;border:0;border-radius:7px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block;font-weight:bold}
-.btn:hover,button:hover{background:var(--navy)}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:#263747;line-height:1.6}
+header{background:linear-gradient(120deg,#102b46,#1769aa);color:white;padding:55px 8%}
+header h1{font-size:clamp(30px,5vw,48px);margin:10px 0}
+header p{margin:5px 0}
+nav{background:white;padding:15px 6%;display:flex;gap:20px;flex-wrap:wrap;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px #0001}
+nav a{color:#102b46;text-decoration:none;font-weight:bold;font-size:14px}
+main{max-width:1100px;margin:auto;padding:25px 18px}
+section{background:white;padding:25px;margin:20px 0;border-radius:12px;box-shadow:0 3px 15px #0000000c}
+h2{color:#102b46;border-bottom:2px solid #e7edf4;padding-bottom:10px}
+h3{color:#1769aa}
+.item{padding:14px;border:1px solid #e2e9f0;border-radius:9px;margin:12px 0}
+.item h3{margin:0 0 5px}
+button,.btn{display:inline-block;background:#1769aa;color:white;border:0;border-radius:6px;padding:11px 17px;cursor:pointer;text-decoration:none;font-weight:bold;margin:4px 3px}
+button:hover,.btn:hover{background:#102b46}
 .secondary{background:#64748b}
 .danger{background:#b42318}
-input,textarea,select{width:100%;padding:11px;border:1px solid #ccd5df;border-radius:7px;margin:5px 0 13px;font:inherit}
+input,textarea,select{width:100%;padding:11px;margin:5px 0 13px;border:1px solid #ccd5df;border-radius:6px;font:inherit}
 textarea{min-height:90px}
 label{font-weight:bold;font-size:14px}
-.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .hidden{display:none!important}
-#status{padding:12px;border-radius:8px;background:#eef5fb;margin:12px 0;white-space:pre-wrap}
-#adminArea{border:2px solid #d9e5f1}
-footer{text-align:center;background:var(--navy);color:white;padding:28px;margin-top:35px}
-footer a{color:#f2c66d}
-.small{font-size:13px}
-@media(max-width:600px){header{padding:35px 22px}nav{gap:12px}section{padding:19px}}
+#status{padding:12px;background:#eef5fb;border-radius:7px;margin:12px 0;overflow-wrap:anywhere}
+footer{text-align:center;background:#102b46;color:white;padding:25px}
+.small{font-size:13px;color:#657587}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+@media(max-width:600px){header{padding:35px 22px}section{padding:18px}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="tag">Academic Portfolio & Research Profile</div>
-  <h1>Dr. Megbar Wondie Birhan</h1>
-  <p><strong>Associate Professor of Atmospheric Physics</strong></p>
-  <p>Debre Markos University | Ethiopia</p>
-  <p>Atmospheric Science · Climate Research · Weather Radar · AI Applications · Climate Resilience</p>
+<p style="color:#f1c66c;letter-spacing:2px">ACADEMIC PORTFOLIO</p>
+<h1>Dr. Megbar Wondie Birhan</h1>
+<h3 style="color:white">Associate Professor of Atmospheric Physics</h3>
+<p>Debre Markos University, Ethiopia</p>
+<p>Atmospheric Science | Climate Variability | Weather Radar | Drought Early Warning | Artificial Intelligence</p>
 </header>
 
 <nav>
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#experience">Experience</a>
-  <a href="#research">Research</a>
-  <a href="#publications">Publications</a>
-  <a href="#certificates">Certificates</a>
-  <a href="#contact">Contact</a>
-  <a href="#administrator">Administrator</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#research">Research</a>
+<a href="#publications">Publications</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+<a href="#admin">Administrator</a>
 </nav>
 
 <main>
 <section id="about">
-  <h2>About Me</h2>
-  <p id="biography">Dr. Megbar Wondie Birhan is an Associate Professor of Atmospheric Physics at Debre Markos University, Ethiopia. His research interests include atmospheric physics, weather radar, climate variability, drought monitoring and early warning, remote sensing, climate services, and artificial intelligence applications in climate and agriculture.</p>
-  <p><strong>Institution:</strong> <span id="institution">Debre Markos University</span></p>
-  <p><strong>Academic title:</strong> <span id="academicTitle">Associate Professor of Atmospheric Physics</span></p>
-  <p><a id="cvLink" class="btn hidden" href="#" target="_blank" rel="noopener">Download Academic CV</a></p>
+<h2>About Me</h2>
+<p id="biography">I am an Associate Professor of Atmospheric Physics at Debre Markos University, Ethiopia. My research interests include atmospheric physics, weather radar physics, climate variability, drought monitoring and early warning, remote sensing, climate services and artificial intelligence applications in climate and agriculture.</p>
+<p><b>Institution:</b> <span id="institution">Debre Markos University</span></p>
+<p><b>Academic title:</b> <span id="academicTitle">Associate Professor of Atmospheric Physics</span></p>
+<a id="cvLink" class="btn hidden" target="_blank" rel="noopener">Download Academic CV</a>
 </section>
 
 <section id="education">
-  <h2>Academic Qualifications</h2>
-  <div id="educationList"><p class="muted">Loading academic qualifications...</p></div>
+<h2>Academic Qualifications</h2>
+<div id="educationList">Loading...</div>
 </section>
 
 <section id="experience">
-  <h2>Professional Experience</h2>
-  <div id="experienceList"><p class="muted">Loading professional experience...</p></div>
+<h2>Professional Experience</h2>
+<div id="experienceList">Loading...</div>
 </section>
 
 <section id="research">
-  <h2>Research Projects</h2>
-  <div id="projectsList"><p class="muted">Loading research projects...</p></div>
+<h2>Research Projects</h2>
+<div id="projectsList">Loading...</div>
 </section>
 
 <section id="publications">
-  <h2>Publications</h2>
-  <div id="publicationsList"><p class="muted">Loading publications...</p></div>
+<h2>Publications</h2>
+<div id="publicationsList">Loading...</div>
+<p><a href="https://orcid.org/0000-0002-7061-6738" target="_blank" rel="noopener">View my ORCID research profile</a></p>
 </section>
 
 <section id="certificates">
-  <h2>Certificates and Professional Training</h2>
-  <div id="certificatesList"><p class="muted">Loading certificates...</p></div>
+<h2>Certificates and Professional Training</h2>
+<div id="certificatesList">Loading...</div>
 </section>
 
 <section id="contact">
-  <h2>Contact and Academic Profiles</h2>
-  <p><strong>Email:</strong> <a id="emailLink" href="mailto:megbar.radiation05@gmail.com">megbar.radiation05@gmail.com</a></p>
-  <p><strong>ORCID:</strong> <a href="https://orcid.org/0000-0002-7061-6738" target="_blank" rel="noopener">0000-0002-7061-6738</a></p>
-  <p><strong>Scopus Author ID:</strong> 57209535311</p>
+<h2>Contact</h2>
+<p><b>Dr. Megbar Wondie Birhan</b></p>
+<p>Debre Markos University, Ethiopia</p>
+<p>Email: <a id="emailLink" href="mailto:megbar.radiation05@gmail.com">megbar.radiation05@gmail.com</a></p>
+<p>ORCID: <a href="https://orcid.org/0000-0002-7061-6738" target="_blank" rel="noopener">0000-0002-7061-6738</a></p>
+<p>Scopus Author ID: 57209535311</p>
 </section>
 
-<section id="administrator">
-  <h2>Administrator Login</h2>
-  <p class="muted">Authorized administrator access only. Sign in to manage your academic portfolio.</p>
-  <div id="loginArea">
-    <label for="adminEmail">Email address</label>
-    <input id="adminEmail" type="email" placeholder="Your administrator email">
-    <label for="adminPassword">Password</label>
-    <input id="adminPassword" type="password" placeholder="Your password">
-    <button id="loginButton" type="button">Sign In</button>
-  </div>
-  <div id="status" role="status">Connecting to the portfolio database...</div>
+<section id="admin">
+<h2>Administrator Login</h2>
+<p class="small">Sign in with your registered administrator email and password to manage your academic information and documents.</p>
 
-  <div id="adminArea" class="hidden">
-    <h3>Portfolio Management Dashboard</h3>
-    <p>You are signed in as <strong id="signedInEmail"></strong>.</p>
-    <button id="logoutButton" class="secondary" type="button">Sign Out</button>
-    <hr>
-    <h3>Manage Portfolio Information</h3>
-    <label for="tableChoice">Select information category</label>
-    <select id="tableChoice">
-      <option value="profile">Profile</option>
-      <option value="education">Education</option>
-      <option value="experience">Professional Experience</option>
-      <option value="research_projects">Research Projects</option>
-      <option value="publications">Publications</option>
-      <option value="certificates">Certificates and Training</option>
-    </select>
-    <div id="editorForm"></div>
-    <div style="margin-top:15px">
-      <button id="saveButton" type="button">Save Information</button>
-      <button id="cancelButton" class="secondary hidden" type="button">Cancel Editing</button>
-    </div>
-    <hr>
-    <h3>Existing Records</h3>
-    <div id="recordsList">Select a category to view its records.</div>
-  </div>
+<div id="loginArea">
+<label>Email address</label>
+<input id="email" type="email" placeholder="Administrator email">
+<label>Password</label>
+<input id="password" type="password" placeholder="Password">
+<button id="loginButton" type="button">Sign In</button>
+</div>
+
+<div id="status" role="status">Connecting to database...</div>
+
+<div id="dashboard" class="hidden">
+<h3>Administrator Dashboard</h3>
+<p>Signed in: <b id="userEmail"></b></p>
+<button id="logoutButton" class="secondary" type="button">Sign Out</button>
+<hr>
+
+<label>Choose information category</label>
+<select id="category">
+<option value="profile">Profile and CV</option>
+<option value="education">Academic Qualifications</option>
+<option value="experience">Professional Experience</option>
+<option value="research_projects">Research Projects</option>
+<option value="publications">Publications</option>
+<option value="certificates">Certificates and Training</option>
+</select>
+
+<div id="recordForm"></div>
+<button id="saveButton" type="button">Save Information</button>
+<button id="cancelButton" class="secondary hidden" type="button">Cancel Editing</button>
+
+<hr>
+<h3>Existing Records</h3>
+<div id="records">Select a category to see your records.</div>
+</div>
 </section>
 </main>
 
 <footer>
-  <p><strong>Dr. Megbar Wondie Birhan</strong></p>
-  <p>Academic Portfolio | Debre Markos University | Ethiopia</p>
-  <p class="small">© <span id="year"></span> All rights reserved.</p>
+<p><b>Dr. Megbar Wondie Birhan</b></p>
+<p>Academic Portfolio | Debre Markos University | Ethiopia</p>
+<p>© <span id="year"></span> All rights reserved.</p>
 </footer>
 
 <script>
-const SUPABASE_URL = "https://uofnhfebdhuwnexxembt.supabase.co";
-const SUPABASE_KEY = "sb_publishable_JSYpxiKYW_lPUBc9VRHFJw_vRjG1AGl";
+const SUPABASE_URL="https://uofnhfebdhuwnexxembt.supabase.co";
+const SUPABASE_KEY="sb_publishable_JSYpxiKYW_lPUBc9VRHFJw_vRj1GAGl";
+const BUCKET="academic-documents";
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 
-const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+document.getElementById("year").textContent=new Date().getFullYear();
 
-document.getElementById("year").textContent = new Date().getFullYear();
+const statusBox=document.getElementById("status");
+const dashboard=document.getElementById("dashboard");
+const loginArea=document.getElementById("loginArea");
+const category=document.getElementById("category");
+const recordForm=document.getElementById("recordForm");
+const records=document.getElementById("records");
 
-const statusBox = document.getElementById("status");
-const adminArea = document.getElementById("adminArea");
-const loginArea = document.getElementById("loginArea");
-const tableChoice = document.getElementById("tableChoice");
-const editorForm = document.getElementById("editorForm");
-const recordsList = document.getElementById("recordsList");
+let editingId=null;
+let editingProfileId=null;
 
-let editingId = null;
-let editingProfileId = null;
-
-const configurations = {
-  profile: [
-    ["full_name","Full name","text"],
-    ["academic_title","Academic title","text"],
-    ["institution","Institution","text"],
-    ["biography","Biography","textarea"],
-    ["email","Email","email"],
-    ["photo_url","Profile photo URL","url"],
-    ["cv_url","Academic CV URL","url"]
-  ],
-  education: [
-    ["qualification","Qualification","text"],
-    ["field","Field of study","text"],
-    ["institution","Institution","text"],
-    ["year_completed","Year completed","number"],
-    ["description","Description","textarea"],
-    ["is_public","Show publicly","checkbox"]
-  ],
-  experience: [
-    ["position","Position","text"],
-    ["institution","Institution","text"],
-    ["start_date","Start date","date"],
-    ["end_date","End date (optional)","date"],
-    ["description","Description","textarea"],
-    ["is_public","Show publicly","checkbox"]
-  ],
-  research_projects: [
-    ["project_title","Project title","text"],
-    ["role","Your role","text"],
-    ["funder","Funding organization","text"],
-    ["start_year","Start year","number"],
-    ["end_year","End year (optional)","number"],
-    ["description","Description","textarea"],
-    ["is_public","Show publicly","checkbox"]
-  ],
-  publications: [
-    ["title","Publication title","text"],
-    ["authors","Authors","textarea"],
-    ["journal","Journal or publisher","text"],
-    ["publication_year","Publication year","number"],
-    ["doi","DOI","text"],
-    ["url","Publication URL","url"],
-    ["is_public","Show publicly","checkbox"]
-  ],
-  certificates: [
-    ["title","Certificate or training title","text"],
-    ["issuing_organization","Issuing organization","text"],
-    ["issue_date","Issue date","date"],
-    ["certificate_file","Certificate URL","url"],
-    ["description","Description","textarea"],
-    ["is_public","Show publicly","checkbox"]
-  ]
+const fields={
+profile:[
+["full_name","Full name","text"],
+["academic_title","Academic title","text"],
+["institution","Institution","text"],
+["biography","Biography","textarea"],
+["email","Email","email"],
+["photo_url","Profile photo URL","url"],
+["cv_url","Current CV URL","url"],
+["cv_file","Upload new CV (PDF)","file"]
+],
+education:[
+["qualification","Qualification","text"],
+["field","Field of study","text"],
+["institution","Institution","text"],
+["year_completed","Year completed","number"],
+["description","Description","textarea"],
+["is_public","Show publicly","checkbox"]
+],
+experience:[
+["position","Position","text"],
+["institution","Institution","text"],
+["start_date","Start date","date"],
+["end_date","End date","date"],
+["description","Description","textarea"],
+["is_public","Show publicly","checkbox"]
+],
+research_projects:[
+["project_title","Project title","text"],
+["role","Your role","text"],
+["funder","Funding organization","text"],
+["start_year","Start year","number"],
+["end_year","End year","number"],
+["description","Description","textarea"],
+["is_public","Show publicly","checkbox"]
+],
+publications:[
+["title","Publication title","text"],
+["authors","Authors","textarea"],
+["journal","Journal or publisher","text"],
+["publication_year","Publication year","number"],
+["doi","DOI","text"],
+["url","Publication URL","url"],
+["is_public","Show publicly","checkbox"]
+],
+certificates:[
+["title","Certificate or training title","text"],
+["issuing_organization","Issuing organization","text"],
+["issue_date","Issue date","date"],
+["certificate_file","Existing certificate URL","url"],
+["certificate_upload","Upload certificate (PDF or image)","file"],
+["description","Description","textarea"],
+["is_public","Show publicly","checkbox"]
+]
 };
 
-function setStatus(message, error=false) {
-  statusBox.textContent = message;
-  statusBox.style.background = error ? "#fff0ef" : "#eef5fb";
-  statusBox.style.color = error ? "#a21b16" : "#243447";
+function message(text,error=false){
+statusBox.textContent=text;
+statusBox.style.background=error?"#fff0ef":"#eef5fb";
+statusBox.style.color=error?"#a21b16":"#263747";
 }
 
-function escapeHTML(value) {
-  return String(value ?? "").replace(/[&<>"']/g, c => ({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  })[c]);
+function esc(value){
+return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
 
-function safeLink(value) {
-  try {
-    const u = new URL(value);
-    return ["http:","https:"].includes(u.protocol) ? u.href : "";
-  } catch {
-    return "";
-  }
+function validUrl(value){
+try{
+const u=new URL(value);
+return ["http:","https:"].includes(u.protocol)?u.href:"";
+}catch{return "";}
 }
 
-function makeItem(title, details, url) {
-  const link = safeLink(url);
-  return `<article class="item">
-    <h3>${escapeHTML(title || "Untitled")}</h3>
-    <p>${escapeHTML(details || "")}</p>
-    ${link ? `<a href="${escapeHTML(link)}" target="_blank" rel="noopener">View details / document</a>` : ""}
-  </article>`;
+function item(title,detail,url){
+const link=validUrl(url);
+return `<article class="item">
+<h3>${esc(title||"Untitled")}</h3>
+<p>${detail||""}</p>
+${link?`<a href="${esc(link)}" target="_blank" rel="noopener">View / Download document</a>`:""}
+</article>`;
 }
 
-async function loadPublicData() {
-  try {
-    const {data: profiles, error: profileError} = await db
-      .from("profile").select("*").order("updated_at",{ascending:false}).limit(1);
-    if (profileError) throw profileError;
-
-    if (profiles && profiles.length) {
-      const p = profiles[0];
-      document.getElementById("biography").textContent = p.biography || "";
-      document.getElementById("institution").textContent = p.institution || "";
-      document.getElementById("academicTitle").textContent = p.academic_title || "";
-      if (p.email) {
-        const emailLink = document.getElementById("emailLink");
-        emailLink.textContent = p.email;
-        emailLink.href = "mailto:" + p.email;
-      }
-      if (safeLink(p.cv_url)) {
-        const cv = document.getElementById("cvLink");
-        cv.href = safeLink(p.cv_url);
-        cv.classList.remove("hidden");
-      }
-    }
-
-    const jobs = [
-      ["education","educationList","qualification",r => `${r.field || ""} · ${r.institution || ""} · ${r.year_completed || ""}`],
-      ["experience","experienceList","position",r => `${r.institution || ""} · ${r.start_date || ""} – ${r.end_date || "Present"}<br>${escapeHTML(r.description || "")}`],
-      ["research_projects","projectsList","project_title",r => `${r.role || ""} · ${r.funder || ""} · ${r.start_year || ""} – ${r.end_year || "Ongoing"}<br>${escapeHTML(r.description || "")}`],
-      ["publications","publicationsList","title",r => `${r.authors || ""} · ${r.journal || ""} · ${r.publication_year || ""}`],
-      ["certificates","certificatesList","title",r => `${r.issuing_organization || ""} · ${r.issue_date || ""}<br>${escapeHTML(r.description || "")}`]
-    ];
-
-    for (const [table, elementId, titleField, detailFn] of jobs) {
-      const {data, error} = await db.from(table).select("*").eq("is_public",true).order("id",{ascending:false});
-      if (error) throw error;
-      const html = (data || []).map(r => {
-        const url = table === "certificates" ? r.certificate_file : (table === "publications" ? r.url : "");
-        return makeItem(r[titleField], detailFn(r), url);
-      }).join("");
-      document.getElementById(elementId).innerHTML = html || '<p class="muted">No public records have been added yet.</p>';
-    }
-    setStatus("Database connection successful. Public portfolio information loaded.");
-  } catch (error) {
-    console.error(error);
-    setStatus("Database connection or loading error: " + error.message, true);
-  }
+async function loadPublic(){
+try{
+const {data:p,error:pe}=await db.from("profile").select("*").order("updated_at",{ascending:false}).limit(1);
+if(pe)throw pe;
+if(p&&p.length){
+const x=p[0];
+document.getElementById("biography").textContent=x.biography||"";
+document.getElementById("institution").textContent=x.institution||"";
+document.getElementById("academicTitle").textContent=x.academic_title||"";
+if(x.email){
+const e=document.getElementById("emailLink");
+e.textContent=x.email;e.href="mailto:"+x.email;
+}
+if(validUrl(x.cv_url)){
+const cv=document.getElementById("cvLink");
+cv.href=validUrl(x.cv_url);cv.classList.remove("hidden");
+}
 }
 
-function renderForm(record={}) {
-  const table = tableChoice.value;
-  const fields = configurations[table];
-  editorForm.innerHTML = fields.map(([name,label,type]) => {
-    const value = record[name] ?? "";
-    if (type === "checkbox") {
-      return `<label><input style="width:auto;margin-right:8px" type="checkbox" id="field_${name}" ${value === true || (!record.id && value === "") ? "checked" : ""}> ${label}</label>`;
-    }
-    if (type === "textarea") {
-      return `<label>${label}</label><textarea id="field_${name}">${escapeHTML(value)}</textarea>`;
-    }
-    return `<label>${label}</label><input id="field_${name}" type="${type}" value="${escapeHTML(value)}">`;
-  }).join("");
+const jobs=[
+["education","educationList","qualification",r=>`${esc(r.field)} · ${esc(r.institution)} · ${esc(r.year_completed)}`,""],
+["experience","experienceList","position",r=>`${esc(r.institution)} · ${esc(r.start_date)} – ${esc(r.end_date||"Present")}<br>${esc(r.description)}`,""],
+["research_projects","projectsList","project_title",r=>`${esc(r.role)} · ${esc(r.funder)} · ${esc(r.start_year)} – ${esc(r.end_year||"Ongoing")}<br>${esc(r.description)}`,""],
+["publications","publicationsList","title",r=>`${esc(r.authors)} · ${esc(r.journal)} · ${esc(r.publication_year)}`,"url"],
+["certificates","certificatesList","title",r=>`${esc(r.issuing_organization)} · ${esc(r.issue_date)}<br>${esc(r.description)}`,"certificate_file"]
+];
+
+for(const [table,element,titleField,detailField,urlField] of jobs){
+const {data,error}=await db.from(table).select("*").eq("is_public",true).order("id",{ascending:false});
+if(error)throw error;
+document.getElementById(element).innerHTML=(data||[]).map(r=>item(r[titleField],detailField(r),urlField?r[urlField]:"")).join("")||'<p class="small">No public records have been added yet.</p>';
+}
+message("Database connection successful. Public information loaded.");
+}catch(e){
+console.error(e);
+message("Database loading problem: "+e.message,true);
+}
 }
 
-function readForm() {
-  const table = tableChoice.value;
-  const result = {};
-  for (const [name,label,type] of configurations[table]) {
-    const element = document.getElementById("field_" + name);
-    result[name] = type === "checkbox" ? element.checked : (element.value.trim() || null);
-    if (type === "number" && result[name] !== null) result[name] = Number(result[name]);
-  }
-  return result;
+function drawForm(row={}){
+const table=category.value;
+recordForm.innerHTML=fields[table].map(([name,label,type])=>{
+const value=row[name]??"";
+if(type==="checkbox")return `<label><input id="f_${name}" type="checkbox" style="width:auto" ${value===true||(!row.id&&value==="")?"checked":""}> ${label}</label>`;
+if(type==="textarea")return `<label>${label}</label><textarea id="f_${name}">${esc(value)}</textarea>`;
+if(type==="file")return `<label>${label}</label><input id="f_${name}" type="file" accept="${name==="cv_file"?".pdf":".pdf,.jpg,.jpeg,.png"}">`;
+return `<label>${label}</label><input id="f_${name}" type="${type}" value="${esc(value)}">`;
+}).join("");
 }
 
-function resetForm() {
-  editingId = null;
-  editingProfileId = null;
-  renderForm();
-  document.getElementById("cancelButton").classList.add("hidden");
+async function uploadFile(file,prefix){
+const clean=file.name.replace(/[^a-zA-Z0-9._-]/g,"_");
+const path=prefix+"/"+Date.now()+"_"+clean;
+const {error}=await db.storage.from(BUCKET).upload(path,file,{upsert:false});
+if(error)throw error;
+const {data}=db.storage.from(BUCKET).getPublicUrl(path);
+return data.publicUrl;
 }
 
-async function loadAdminRecords() {
-  const table = tableChoice.value;
-  recordsList.textContent = "Loading records...";
-  const {data,error} = await db.from(table).select("*").order("id",{ascending:false});
-  if (error) {
-    recordsList.textContent = "Could not load records: " + error.message;
-    return;
-  }
-  if (!data || !data.length) {
-    recordsList.textContent = "No records found. Use the form above to add your first record.";
-    return;
-  }
-  recordsList.innerHTML = data.map(row => {
-    const titleField = {
-      profile:"full_name",education:"qualification",experience:"position",
-      research_projects:"project_title",publications:"title",certificates:"title"
-    }[table];
-    return `<div class="item">
-      <strong>${escapeHTML(row[titleField] || "Profile record")}</strong>
-      <p class="small">ID: ${escapeHTML(row.id)} ${row.is_public === false ? " · Private" : ""}</p>
-      <button type="button" data-edit="${escapeHTML(row.id)}">Edit</button>
-      ${table !== "profile" ? `<button class="danger" type="button" data-delete="${escapeHTML(row.id)}">Delete</button>` : ""}
-    </div>`;
-  }).join("");
-
-  recordsList.querySelectorAll("[data-edit]").forEach(button => {
-    button.addEventListener("click", () => editRecord(button.dataset.edit));
-  });
-  recordsList.querySelectorAll("[data-delete]").forEach(button => {
-    button.addEventListener("click", () => deleteRecord(button.dataset.delete));
-  });
+async function readValues(){
+const table=category.value;
+const values={};
+for(const [name,label,type] of fields[table]){
+const el=document.getElementById("f_"+name);
+if(type==="file")continue;
+values[name]=type==="checkbox"?el.checked:(el.value.trim()||null);
+if(type==="number"&&values[name]!==null)values[name]=Number(values[name]);
+}
+if(table==="profile"){
+const file=document.getElementById("f_cv_file").files[0];
+if(file){
+if(file.type!=="application/pdf")throw new Error("Please upload your CV as a PDF file.");
+values.cv_url=await uploadFile(file,"cv");
+}
+}
+if(table==="certificates"){
+const file=document.getElementById("f_certificate_upload").files[0];
+if(file){
+if(!["application/pdf","image/jpeg","image/png"].includes(file.type))throw new Error("Upload a PDF, JPG or PNG certificate.");
+values.certificate_file=await uploadFile(file,"certificates");
+}
+}
+return values;
 }
 
-async function editRecord(id) {
-  const table = tableChoice.value;
-  const {data,error} = await db.from(table).select("*").eq("id",id).single();
-  if (error) return setStatus(error.message,true);
-  editingId = id;
-  editingProfileId = table === "profile" ? id : null;
-  renderForm(data);
-  document.getElementById("cancelButton").classList.remove("hidden");
-  editorForm.scrollIntoView({behavior:"smooth",block:"center"});
+function resetForm(){
+editingId=null;editingProfileId=null;
+drawForm();
+document.getElementById("cancelButton").classList.add("hidden");
 }
 
-async function deleteRecord(id) {
-  if (!confirm("Are you sure you want to delete this record?")) return;
-  const {error} = await db.from(tableChoice.value).delete().eq("id",id);
-  if (error) return setStatus("Delete failed: " + error.message,true);
-  setStatus("Record deleted successfully.");
-  await loadAdminRecords();
-  await loadPublicData();
+async function loadRecords(){
+const table=category.value;
+records.textContent="Loading records...";
+const {data,error}=await db.from(table).select("*").order("id",{ascending:false});
+if(error){records.textContent=error.message;return;}
+if(!data||!data.length){records.textContent="No records yet. Add your first record using the form above.";return;}
+const titleField={profile:"full_name",education:"qualification",experience:"position",research_projects:"project_title",publications:"title",certificates:"title"}[table];
+records.innerHTML=data.map(r=>`<div class="item">
+<b>${esc(r[titleField]||"Profile record")}</b>
+<p class="small">Record ID: ${esc(r.id)} ${r.is_public===false?" · Private":""}</p>
+<button type="button" data-edit="${esc(r.id)}">Edit</button>
+${table==="profile"?"":`<button class="danger" type="button" data-delete="${esc(r.id)}">Delete</button>`}
+</div>`).join("");
+records.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>editRecord(b.dataset.edit));
+records.querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>deleteRecord(b.dataset.delete));
 }
 
-async function saveRecord() {
-  const table = tableChoice.value;
-  const values = readForm();
-  let query;
-  if (table === "profile") {
-    if (editingProfileId) {
-      query = db.from("profile").update(values).eq("id",editingProfileId);
-    } else {
-      const {data,error} = await db.from("profile").select("id").limit(1);
-      if (error) return setStatus(error.message,true);
-      query = data && data.length
-        ? db.from("profile").update(values).eq("id",data[0].id)
-        : db.from("profile").insert(values);
-    }
-  } else if (editingId) {
-    query = db.from(table).update(values).eq("id",editingId);
-  } else {
-    query = db.from(table).insert(values);
-  }
-
-  const {error} = await query;
-  if (error) {
-    setStatus("Could not save information: " + error.message,true);
-    return;
-  }
-  setStatus("Information saved successfully.");
-  resetForm();
-  await loadAdminRecords();
-  await loadPublicData();
+async function editRecord(id){
+const table=category.value;
+const {data,error}=await db.from(table).select("*").eq("id",id).single();
+if(error){message(error.message,true);return;}
+editingId=id;
+editingProfileId=table==="profile"?id:null;
+drawForm(data);
+document.getElementById("cancelButton").classList.remove("hidden");
+recordForm.scrollIntoView({behavior:"smooth"});
 }
 
-async function checkAdmin(user) {
-  const {data,error} = await db.from("admin_users")
-    .select("user_id").eq("user_id",user.id).maybeSingle();
-  if (error) {
-    setStatus("Could not verify administrator access: " + error.message,true);
-    return false;
-  }
-  if (!data) {
-    setStatus("This account is signed in, but it is not registered as an administrator.",true);
-    return false;
-  }
-  return true;
+async function deleteRecord(id){
+if(!confirm("Delete this record?"))return;
+const {error}=await db.from(category.value).delete().eq("id",id);
+if(error){message(error.message,true);return;}
+message("Record deleted.");
+await loadRecords();await loadPublic();
 }
 
-async function showAdmin(user) {
-  const allowed = await checkAdmin(user);
-  if (!allowed) {
-    await db.auth.signOut();
-    return;
-  }
-  loginArea.classList.add("hidden");
-  adminArea.classList.remove("hidden");
-  document.getElementById("signedInEmail").textContent = user.email || "";
-  setStatus("Administrator access verified.");
-  renderForm();
-  await loadAdminRecords();
+async function saveRecord(){
+try{
+message("Saving information and uploading any selected file...");
+const table=category.value;
+const values=await readValues();
+let result;
+if(table==="profile"){
+if(editingProfileId){
+result=await db.from(table).update(values).eq("id",editingProfileId);
+}else{
+const {data,error}=await db.from("profile").select("id").limit(1);
+if(error)throw error;
+result=data&&data.length
+?await db.from(table).update(values).eq("id",data[0].id)
+:await db.from(table).insert(values);
+}
+}else if(editingId){
+result=await db.from(table).update(values).eq("id",editingId);
+}else{
+result=await db.from(table).insert(values);
+}
+if(result.error)throw result.error;
+message("Saved successfully.");
+resetForm();
+await loadRecords();await loadPublic();
+}catch(e){
+console.error(e);
+message("Could not save: "+e.message,true);
+}
 }
 
-document.getElementById("loginButton").addEventListener("click", async () => {
-  const email = document.getElementById("adminEmail").value.trim();
-  const password = document.getElementById("adminPassword").value;
-  if (!email || !password) return setStatus("Please enter your email and password.",true);
-  setStatus("Signing in...");
-  const {data,error} = await db.auth.signInWithPassword({email,password});
-  if (error) return setStatus("Login failed: " + error.message,true);
-  await showAdmin(data.user);
+async function verifyAdmin(user){
+const {data,error}=await db.from("admin_users").select("user_id").eq("user_id",user.id).maybeSingle();
+if(error){message("Administrator verification failed: "+error.message,true);return false;}
+if(!data){message("This account is not registered as an administrator.",true);return false;}
+return true;
+}
+
+async function showDashboard(user){
+if(!await verifyAdmin(user)){
+await db.auth.signOut();return;
+}
+loginArea.classList.add("hidden");
+dashboard.classList.remove("hidden");
+document.getElementById("userEmail").textContent=user.email||"";
+message("Administrator access verified.");
+drawForm();await loadRecords();
+}
+
+document.getElementById("loginButton").onclick=async()=>{
+const email=document.getElementById("email").value.trim();
+const password=document.getElementById("password").value;
+if(!email||!password){message("Enter your email and password.",true);return;}
+message("Signing in...");
+const {data,error}=await db.auth.signInWithPassword({email,password});
+if(error){message("Login failed: "+error.message,true);return;}
+await showDashboard(data.user);
+};
+
+document.getElementById("logoutButton").onclick=async()=>{
+await db.auth.signOut();
+dashboard.classList.add("hidden");
+loginArea.classList.remove("hidden");
+message("You have signed out.");
+};
+
+document.getElementById("saveButton").onclick=saveRecord;
+document.getElementById("cancelButton").onclick=resetForm;
+category.onchange=async()=>{resetForm();await loadRecords();};
+
+async function start(){
+await loadPublic();
+const {data}=await db.auth.getSession();
+if(data.session)await showDashboard(data.session.user);
+db.auth.onAuthStateChange((event,session)=>{
+if(event==="SIGNED_OUT"){
+dashboard.classList.add("hidden");
+loginArea.classList.remove("hidden");
+}
 });
-
-document.getElementById("logoutButton").addEventListener("click", async () => {
-  await db.auth.signOut();
-  adminArea.classList.add("hidden");
-  loginArea.classList.remove("hidden");
-  setStatus("You have signed out.");
-});
-
-document.getElementById("saveButton").addEventListener("click", saveRecord);
-document.getElementById("cancelButton").addEventListener("click", resetForm);
-tableChoice.addEventListener("change", async () => {
-  resetForm();
-  await loadAdminRecords();
-});
-
-async function start() {
-  await loadPublicData();
-  const {data} = await db.auth.getSession();
-  if (data.session) await showAdmin(data.session.user);
-  db.auth.onAuthStateChange((event,session) => {
-    if (event === "SIGNED_OUT") {
-      adminArea.classList.add("hidden");
-      loginArea.classList.remove("hidden");
-    }
-  });
 }
-
-renderForm();
+drawForm();
 start();
 </script>
 </body>
