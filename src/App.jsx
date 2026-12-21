@@ -15,11 +15,13 @@ const supabase =
     ? createClient(SUPABASE_URL, SUPABASE_KEY)
     : null;
 
+
 const profile = {
   name: "MEGBAR WONDIE BIRHAN",
   degree: "PhD",
   title: "Associate Professor of Atmospheric Physics",
   institution: "Debre Markos University, Ethiopia",
+  photo: "https://uofnhfebdhuwnexxembt.supabase.co/storage/v1/object/public/Profile-photos/20190801_113543.jpg",
   email: "",
   orcid: "https://orcid.org/0000-0002-7061-6738",
   linkedin: "https://www.linkedin.com/in/megbar-wondie-phd-029925329/",
@@ -32,6 +34,7 @@ const profile = {
     "Hydrometeorology and Watershed Science"
   ]
 };
+
 
 const sections = [
   { id: "about", label: "About", icon: User },
