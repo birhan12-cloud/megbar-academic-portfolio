@@ -1,5 +1,6 @@
 
 import React, { useEffect, useState } from "react";
+import profilePhoto from "../megbar-profile.jpg";
 import { createClient } from "@supabase/supabase-js";
 import {
   User, BookOpen, Briefcase, Award, FolderOpen, FileText,
@@ -21,7 +22,7 @@ const profile = {
   degree: "PhD",
   title: "Associate Professor of Atmospheric Physics",
   institution: "Debre Markos University, Ethiopia",
-  photo: "/megbar-profile.jpg",
+ photo: profilePhoto,
   orcid: "https://orcid.org/0000-0002-7061-6738",
   linkedin: "https://www.linkedin.com/in/megbar-wondie-phd-029925329/",
   research: [
