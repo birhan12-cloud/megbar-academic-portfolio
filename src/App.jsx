@@ -21,8 +21,7 @@ const profile = {
   degree: "PhD",
   title: "Associate Professor of Atmospheric Physics",
   institution: "Debre Markos University, Ethiopia",
-  photo: "https://uofnhfebdhuwnexxembt.supabase.co/storage/v1/object/public/Profile-photos/20190801_113543.jpg",
-  email: "",
+  photo: "/megbar-profile.jpg",
   orcid: "https://orcid.org/0000-0002-7061-6738",
   linkedin: "https://www.linkedin.com/in/megbar-wondie-phd-029925329/",
   research: [
