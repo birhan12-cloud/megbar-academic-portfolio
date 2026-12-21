@@ -371,7 +371,7 @@ export default function App() {
       <main id="top">
         <section style={styles.hero}>
           <div style={styles.heroContent}>
-            <img src={profile.photo} alt="Dr. Megbar Wondie Birhan" style={{width: "180px", height: "180px", borderRadius: "50%", objectFit: "cover"}} />
+           <img src="/megbar-profile.jpg" alt="Dr. Megbar Wondie Birhan" style={{width: "180px", height: "180px", borderRadius: "50%", objectFit: "cover"}} />
             <p style={styles.eyebrow}>ACADEMIC AND RESEARCH PORTFOLIO</p>
             <h1>{profile.name}, <span>{profile.degree}</span></h1>
             <h2>{profile.title}</h2>
