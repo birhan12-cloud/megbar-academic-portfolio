@@ -673,10 +673,8 @@ export default function App() {
     });
 
     tables.forEach(table => {
-      nextData[table] = (nextData[table] || []).filter(
-        item => item.is_public !== false
-      );
-    });
+  nextData[table] = nextData[table] || [];
+});
 
     setData(nextData);
     setErrors(nextErrors);
