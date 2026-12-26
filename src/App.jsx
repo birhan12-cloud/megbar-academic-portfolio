@@ -1,9 +1,11 @@
-
 export default function App() {
   const [data, setData] = useState({
     education: [],
     experience: [],
     research_projects: [],
+    research_grants: [],
+    awards: [],
+    supervision: [],
     publications: [],
     certificates: [],
     conferences: []
@@ -42,6 +44,9 @@ export default function App() {
       "education",
       "experience",
       "research_projects",
+      "research_grants",
+      "awards",
+      "supervision",
       "publications",
       "certificates",
       "conferences"
@@ -74,6 +79,18 @@ export default function App() {
     );
 
     nextData.conferences = (nextData.conferences || []).filter(
+      item => item.is_public !== false
+    );
+
+    nextData.research_grants = (nextData.research_grants || []).filter(
+      item => item.is_public !== false
+    );
+
+    nextData.awards = (nextData.awards || []).filter(
+      item => item.is_public !== false
+    );
+
+    nextData.supervision = (nextData.supervision || []).filter(
       item => item.is_public !== false
     );
 
@@ -203,19 +220,58 @@ export default function App() {
           <DataList rows={data.research_projects} />
 
           <h3 style={styles.subheading}>Research Grants</h3>
-          <p style={styles.muted}>
-            Research grant information will be added here.
-          </p>
+          {loading ? (
+            <p style={styles.muted}>Loading research grants...</p>
+          ) : (
+            <DataList rows={data.research_grants} />
+          )}
 
           <h3 style={styles.subheading}>Awards and Recognition</h3>
-          <p style={styles.muted}>
-            Awards and recognition will be added here.
-          </p>
+          {loading ? (
+            <p style={styles.muted}>Loading awards and recognition...</p>
+          ) : (
+            <DataList rows={data.awards} />
+          )}
 
           <h3 style={styles.subheading}>PhD and MSc Supervision</h3>
-          <p style={styles.muted}>
-            Supervision information will be added here.
-          </p>
+          {loading ? (
+            <p style={styles.muted}>Loading supervision information...</p>
+          ) : (
+            <>
+              <div style={styles.dataGrid}>
+                {data.supervision.map((item, index) => (
+                  <article key={item.id ?? index} style={styles.dataCard}>
+                    <h3 style={{ color: "#123957", marginTop: 0 }}>
+                      {item.student_name}
+                    </h3>
+                    {item.degree && (
+                      <p><strong>Degree:</strong> {item.degree}</p>
+                    )}
+                    {item.thesis_title && (
+                      <p><strong>Thesis Title:</strong> {item.thesis_title}</p>
+                    )}
+                    {item.institution && (
+                      <p><strong>Institution:</strong> {item.institution}</p>
+                    )}
+                    {item.role && (
+                      <p><strong>Role:</strong> {item.role}</p>
+                    )}
+                    {item.completion_year && (
+                      <p><strong>Year:</strong> {item.completion_year}</p>
+                    )}
+                    {item.publication_status && (
+                      <p><strong>Status:</strong> {item.publication_status}</p>
+                    )}
+                  </article>
+                ))}
+              </div>
+              {!data.supervision.length && (
+                <p style={styles.muted}>
+                  Supervision information will be displayed here when published.
+                </p>
+              )}
+            </>
+          )}
 
           <h3 style={styles.subheading}>Conferences and Presentations</h3>
 
