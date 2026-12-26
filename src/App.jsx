@@ -733,7 +733,7 @@ export default function App() {
         <section style={styles.hero}>
           <div style={styles.heroContent}>
            <img
-  src="/megbar-profile.jpg"
+  src="https://raw.githubusercontent.com/birhan12-cloud/megbar-academic-portfolio/portfolio-expansion/megbar-profile.jpg"
   alt="Dr. Megbar Wondie Birhan"
   style={styles.profileCircle}
 />
