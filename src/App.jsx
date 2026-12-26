@@ -732,7 +732,11 @@ export default function App() {
       <main id="top">
         <section style={styles.hero}>
           <div style={styles.heroContent}>
-            <div style={styles.profileCircle}>MWB</div>
+           <img
+  src="/megbar-profile.jpg"
+  alt="Dr. Megbar Wondie Birhan"
+  style={styles.profileCircle}
+/>
 
             <p style={styles.eyebrow}>
               ACADEMIC AND RESEARCH PORTFOLIO
@@ -1068,20 +1072,16 @@ const styles = {
     maxWidth: 850,
     margin: "auto"
   },
-  profileCircle: {
-    width: 145,
-    height: 145,
-    borderRadius: "50%",
-    background: "#c9a66b",
-    color: "#102b46",
-    display: "flex",
-    alignItems: "center",
-    justifyContent: "center",
-    fontSize: 38,
-    fontWeight: 800,
-    margin: "0 auto 24px",
-    border: "5px solid rgba(255,255,255,.7)"
-  },
+ profileCircle: {
+  width: 145,
+  height: 145,
+  borderRadius: "50%",
+  objectFit: "cover",
+  objectPosition: "center",
+  display: "block",
+  margin: "0 auto 24px",
+  border: "5px solid rgba(255,255,255,.7)"
+},
   eyebrow: {
     color: "#e5c995",
     letterSpacing: 2,
